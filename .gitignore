@@ -1,0 +1,35 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.settings/
+.project
+.classpath
+.springBeans
+.sts4-cache
+bin/
+*.iws
+*.iml
+*.ipr
+.settings/
+.metadata
+.idea/
+.classpath
+.project
+*.prefs
+
+# Logs
+logs/
+*.log
+
+# MongoDB
+data/
+
+# OS
+.DS_Store
+Thumbs.db
